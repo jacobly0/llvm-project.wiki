@@ -3,7 +3,7 @@
 ## Download Latest Nightly Build
 
 * Windows
-  - [Release](https://jacobly.com/llvm/ez80-clang-WindowsRelease.zip)
+  - [Release](https://jacobly.com/llvm/ez80-clang.exe-WindowsRelease.zip)
 * MacOS
   - [Release](https://jacobly.com/llvm/ez80-clang-macOSRelease.zip)
   - [Debug](https://jacobly.com/llvm/ez80-clang-macOSDebug.zip)
