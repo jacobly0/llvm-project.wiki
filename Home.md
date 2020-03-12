@@ -1,6 +1,17 @@
 # Welcome to the LLVM (e)Z80 wiki!
 
-## Quick Start
+## Download Latest Nightly Build
+
+* Windows
+  - [Release](https://jacobly.com/llvm/ez80-clang-WindowsRelease.zip)
+* MacOS
+  - [Release](https://jacobly.com/llvm/ez80-clang-macOSRelease.zip)
+  - [Debug](https://jacobly.com/llvm/ez80-clang-macOSDebug.zip)
+* Linux
+  - [Release](https://jacobly.com/llvm/ez80-clang-LinuxRelease.zip)
+  - [Debug](https://jacobly.com/llvm/ez80-clang-LinuxDebug.zip)
+
+## Build From Scratch
 
     git clone -b z80 --depth 1 https://github.com/jacobly0/llvm-project.git
     mkdir llvm-project/build
