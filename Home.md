@@ -32,4 +32,4 @@
     ln -s $PWD/bin/opt ~/bin/ez80-opt
     ln -s $PWD/bin/clang ~/bin/ez80-clang
 
-For more info see the LLVM [Getting Started Guide](http://llvm.org/docs/GettingStarted.html) and [CMake Guide](http://llvm.org/docs/CMake.html).
+For more info see the upstream LLVM [Getting Started Guide](http://llvm.org/docs/GettingStarted.html) and [CMake Guide](http://llvm.org/docs/CMake.html).
