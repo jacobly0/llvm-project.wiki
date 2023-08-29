@@ -3,14 +3,14 @@
 ## Download Latest Nightly Build
 
 * Windows Release
-  - [ez80-clang.exe](https://jacobly.com/artifact?repo=llvm-project&branch=z80&file=ez80-clang.exe-WindowsRelease)
-  - [ez80-link.exe](https://jacobly.com/artifact?repo=llvm-project&branch=z80&file=ez80-link.exe-WindowsRelease)
+  - [ez80-clang.exe](https://jacobly.com/artifact?repo=llvm-project&branch=z80&file=ez80-clang.exe-windows-latestRelease)
+  - [ez80-link.exe](https://jacobly.com/artifact?repo=llvm-project&branch=z80&file=ez80-link.exe-windows-latestRelease)
 * MacOS Release
-  - [ez80-clang](https://jacobly.com/artifact?repo=llvm-project&branch=z80&file=ez80-clang-macOSRelease)
-  - [ez80-link](https://jacobly.com/artifact?repo=llvm-project&branch=z80&file=ez80-link-macOSRelease)
+  - [ez80-clang](https://jacobly.com/artifact?repo=llvm-project&branch=z80&file=ez80-clang-macos-latestRelease)
+  - [ez80-link](https://jacobly.com/artifact?repo=llvm-project&branch=z80&file=ez80-link-macos-latestRelease)
 * Linux Release
-  - [ez80-clang](https://jacobly.com/artifact?repo=llvm-project&branch=z80&file=ez80-clang-LinuxRelease)
-  - [ez80-link](https://jacobly.com/artifact?repo=llvm-project&branch=z80&file=ez80-link-LinuxRelease)
+  - [ez80-clang](https://jacobly.com/artifact?repo=llvm-project&branch=z80&file=ez80-clang-ubuntu-latestRelease)
+  - [ez80-link](https://jacobly.com/artifact?repo=llvm-project&branch=z80&file=ez80-link-ubuntu-latestRelease)
 
 ## Build From Scratch
 
